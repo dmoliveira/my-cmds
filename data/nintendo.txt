@@ -9,3 +9,6 @@ https://www.ebgames.com.au/search?category=gaming&subcategory=gaming-video-game&
 https://www.amazon.com.au/s?k=nintendo+switch+games&s=price-asc-rank&crid=K3HQC1CUYX6W&qid=1761478437&rnid=5355423051&sprefix=nintendo%2Caps%2C329&ref=sr_nr_p_36_0_0&low-price=25&high-price=70
 https://www.google.com/search?udm=28&q=nintendo+switch+games+sale&shoprs=CAESBEoCCAEYFyoVbmludGVuZG8gc3dpdGNoIGdhbWVzMhMIBhIHT24gc2FsZRgCIgRKAggBMh4IFxISUHJpY2U6IGxvdyB0byBoaWdoKgQQARgBUAFgAogBAbgBBg&sa=X&ved=2ahUKEwjfmqfU6cCQAxW9T2wGHbkBCzEQ268JKAF6BAgPEAo&biw=1470&bih=716&dpr=2
 https://www.dekudeals.com/hottest?filter[format]=physical&filter[platform]=switch&sort=price
+
+# Used/retro price cross-check; check condition and region, and compare separately from new stock.
+https://superretro.com.au/collections/switch/games?sort_by=price-ascending
