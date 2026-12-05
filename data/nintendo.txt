@@ -1,8 +1,10 @@
 https://www.bigw.com.au/gaming/nintendo-switch/nintendo-switch-games/c/6412113101?sort=price-asc
 https://www.harveynorman.com.au/games-hub/games/nintendo-games/nintendo+switch+2_nintendo+switch/games/1218-1065?dir=ASC&order=price
 https://www.jbhifi.com.au/collections/games-consoles/nintendo-switch-games?hitsPerPage=500&sortBy=price_asc&Availability=Available%20Now
-# Kmart's category covers all console platforms; use it to check Nintendo Switch titles.
-https://www.kmart.com.au/category/tech-and-gaming/console-games/?sortBy=price-low-to-high&f.onepassEligible=true
+# Kmart has no platform facet; this search finds Switch 1/2 games, OnePass and VIC availability.
+https://www.kmart.com.au/search/?searchTerm=Nintendo+Switch+video+game&sortBy=price-low-to-high&f.onepassEligible=true&f.Available%20in%20VIC=True
+# Castlemaine Office Supplies: available Switch 1/2 games; cheapest first.
+https://castlemaineofficesupplies.com.au/search?q=Nintendo+Switch+game&type=product&filter.v.availability=1&sort_by=price-ascending
 https://www.target.com.au/c/entertainment/gaming/games/W171258?platform=Nintendo+Switch+2%2CNintendo+Switch&deliverymodes=Home+Delivery&page=1&sortBy=price&sortOrder=ascending
 https://www.gamesmen.com.au/gaming/nintendo-switch/video-games/sort-by/lowest-price
 https://www.ebgames.com.au/search?category=gaming&subcategory=gaming-video-game&attributes=platform%3Anintendo-switch&condition=new&sort=price&order=asc
